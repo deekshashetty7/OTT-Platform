@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cinematic-dark: #0a0a0f;
+  --color-cinematic-card: #14141f;
+  --color-cinematic-accent: #e50914;
+  --color-cinematic-muted: #6b7280;
+  --shadow-glow: 0 0 40px -10px rgba(229, 9, 20, 0.4);
+  --shadow-card-hover: 0 20px 40px -15px rgba(0,0,0,0.5), 0 0 30px -10px rgba(255,255,255,0.08);
+  --background-image-hero-overlay: linear-gradient(to top, rgba(10,10,15,0.95) 0%, transparent 50%, rgba(10,10,15,0.4) 100%);
+}
+
+@layer base {
+  body {
+    background-color: var(--color-cinematic-dark);
+    color: white;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-image: radial-gradient(ellipse 120% 80% at 50% -20%, rgba(30, 20, 40, 0.5), transparent),
+                      radial-gradient(ellipse 80% 50% at 100% 0%, rgba(20, 15, 35, 0.4), transparent);
+    min-height: 100vh;
+  }
+}
+
+/* Horizontal scroll without scrollbar visible */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Smooth scroll for rows */
+.scroll-smooth-x {
+  scroll-behavior: smooth;
+}
